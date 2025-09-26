@@ -1,0 +1,10 @@
+# .NET
+**/bin/
+**/obj/
+**/publish/
+.vs/
+*.user
+*.suo
+# optional
+*.exe
+*.zip
